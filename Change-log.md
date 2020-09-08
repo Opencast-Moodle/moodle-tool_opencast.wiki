@@ -1,3 +1,8 @@
+## v3.9-r1 (2020090700)
+
+* Add support for files uploaded via the chunk upload form element.
+* Fixed a wrong media type exception.
+
 ## v3.8-r1 (2019112100)
 
 * Supports to upload two streams in block_opencast.
